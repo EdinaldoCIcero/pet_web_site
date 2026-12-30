@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Patinha">
+  <path d="M32 30c8.5 0 17 7.5 17 15.5C49 52 44.5 55 39 54c-2.6-.5-4.7-1.5-7-1.5s-4.4 1-7 1.5c-5.5 1-10-2-10-8.5C15 37.5 23.5 30 32 30Z" fill="#F26B3A"/>
+  <ellipse cx="13.5" cy="26" rx="6.4" ry="8.4" transform="rotate(-20 13.5 26)" fill="#F26B3A"/>
+  <ellipse cx="25" cy="14.5" rx="6.4" ry="8.8" transform="rotate(-8 25 14.5)" fill="#F26B3A"/>
+  <ellipse cx="39" cy="14.5" rx="6.4" ry="8.8" transform="rotate(8 39 14.5)" fill="#F26B3A"/>
+  <ellipse cx="50.5" cy="26" rx="6.4" ry="8.4" transform="rotate(20 50.5 26)" fill="#F26B3A"/>
+</svg>

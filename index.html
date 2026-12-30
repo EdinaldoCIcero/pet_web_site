@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    document.documentElement.classList.replace("no-js", "js");
+  </script>
+
+  <!-- SEO básico -->
+  <title>PET SITE — Banho, Tosa, Creche e Hospedagem para Pets</title>
+  <meta name="description" content="PET SITE: loja cuidadora de pets com banho, tosa, creche e hospedagem. Cuidado carinhoso, ambiente seguro e mascotes que encantam." />
+  <meta name="theme-color" content="#FFF8F0" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (ajustar og:url e og:image para URLs absolutas ao publicar) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="PET SITE" />
+  <meta property="og:title" content="PET SITE — Banho, Tosa, Creche e Hospedagem para Pets" />
+  <meta property="og:description" content="Cuidado carinhoso para cães e gatos: banho, tosa, creche e hospedagem em um ambiente seguro e acolhedor." />
+  <meta property="og:image" content="assets/hero-pets.png" />
+  <meta property="og:image:alt" content="Cachorrinho sentado e gatinho ao lado, mascotes da PET SITE" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PET SITE — Banho, Tosa, Creche e Hospedagem para Pets" />
+  <meta name="twitter:description" content="Cuidado carinhoso para cães e gatos: banho, tosa, creche e hospedagem em um ambiente seguro e acolhedor." />
+  <meta name="twitter:image" content="assets/hero-pets.png" />
+
+  <!-- Favicon (placeholder SVG; trocar pela versão final se houver) -->
+  <link rel="icon" href="assets/paw.svg" type="image/svg+xml" />
+
+  <!-- Google Fonts: Fredoka (títulos/logo) e Nunito (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <!-- ============================================================
+       SEÇÃO 0 — HEADER STICKY / NAVEGAÇÃO
+       Menu mobile controlado por botão (<button>) + script.js.
+       Sem JavaScript, o CSS mantém a navegação visível (classe .no-js).
+       ============================================================ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <!-- Logo em moldura orgânica de coração -->
+      <a class="logo" href="#topo" aria-label="PET SITE — voltar ao início">
+        <span class="logo__badge">
+          <svg class="logo__heart" viewBox="0 0 124 116" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="logo-heart-gradient-header" x1="14%" y1="6%" x2="86%" y2="96%">
+                <stop offset="0%" stop-color="#ff9a6c" />
+                <stop offset="52%" stop-color="#f26b3a" />
+                <stop offset="100%" stop-color="#d9522a" />
+              </linearGradient>
+            </defs>
+            <path
+              class="logo__heart-shape"
+              d="M62 104C24 78 10 54 10 37 10 20 24 10 40 10c10 0 18 6 22 15 4-9 12-15 22-15 16 0 30 10 30 27 0 17-14 41-52 67Z"
+              fill="url(#logo-heart-gradient-header)"
+            />
+            <ellipse cx="39" cy="29" rx="12" ry="6.5" transform="rotate(-32 39 29)" fill="#FFFFFF" opacity=".3" />
+            <circle cx="92" cy="24" r="3.5" fill="#FFE08A" opacity=".85" />
+            <text class="logo__heart-text" x="62" y="48" text-anchor="middle">PET</text>
+            <text class="logo__heart-text logo__heart-text--accent" x="62" y="69" text-anchor="middle">SITE</text>
+          </svg>
+        </span>
+      </a>
+
+      <!-- Botão hambúrguer (aria-expanded e aria-label sincronizados via JS) -->
+      <button
+        class="menu-toggle"
+        type="button"
+        id="menu-toggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+      >
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="menu-principal" aria-label="Navegação principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#diferenciais">Diferenciais</a></li>
+          <li><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="nav__link" href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#contato" aria-label="Agendar horário na PET SITE">Agendar horário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- ============================================================
+         SEÇÃO 1 — HERO
+         ============================================================ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <!-- Elementos decorativos de fundo -->
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__blob hero__blob--1"></span>
+        <span class="hero__blob hero__blob--2"></span>
+        <img class="paw paw--hero-1" src="assets/paw.svg" alt="" width="56" height="56" />
+        <img class="paw paw--hero-2" src="assets/paw.svg" alt="" width="36" height="36" />
+        <img class="paw paw--hero-3" src="assets/paw.svg" alt="" width="30" height="30" />
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow" data-reveal>
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Banho • Tosa • Creche • Hospedagem
+          </p>
+
+          <h1 class="hero__title" id="hero-titulo" data-reveal>
+            Cuidado de verdade para quem faz parte da sua <span class="hero__highlight">família</span>
+          </h1>
+
+          <p class="hero__text" data-reveal>
+            Na PET SITE, cães e gatos recebem carinho, atenção e muito mimo em cada banho,
+            tosa, dia de creche ou noite de hospedagem.
+          </p>
+
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--primary btn--large" href="#contato" aria-label="Agendar banho ou tosa na PET SITE">
+              Agendar banho ou tosa
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                <path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="btn btn--outline btn--large" href="#servicos" aria-label="Conhecer os serviços da PET SITE">Conheça os serviços</a>
+          </div>
+
+          <ul class="hero__highlights" role="list" aria-label="Destaques da PET SITE" data-reveal>
+            <li class="hero__highlight-item">
+              <svg class="hero__check" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="10" cy="10" r="10" fill="currentColor" opacity=".16" />
+                <path d="m6 10.4 2.6 2.6L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Ambiente monitorado
+            </li>
+            <li class="hero__highlight-item">
+              <svg class="hero__check" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="10" cy="10" r="10" fill="currentColor" opacity=".16" />
+                <path d="m6 10.4 2.6 2.6L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Profissionais apaixonados por pets
+            </li>
+            <li class="hero__highlight-item">
+              <svg class="hero__check" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="10" cy="10" r="10" fill="currentColor" opacity=".16" />
+                <path d="m6 10.4 2.6 2.6L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Muito carinho e petiscos
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__pets-wrap" data-reveal>
+            <span class="hero__pets-bg" aria-hidden="true"></span>
+            <img
+              class="hero__pets"
+              src="assets/hero-pets.png"
+              alt="Cachorrinho dourado sentado ao lado de um gatinho laranja, os mascotes da PET SITE"
+              width="1229"
+              height="1280"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 2 — SOBRE & SERVIÇOS
+         Card central (position: relative) com grid 2x2 de serviços,
+         gatinho dormindo na borda superior, cachorrinho apoiado na
+         lateral esquerda e patinhas ao fundo.
+         ============================================================ -->
+    <section class="about" id="servicos" aria-labelledby="servicos-titulo">
+      <!-- Patinhas decorativas ao fundo -->
+      <div class="about__paws" aria-hidden="true">
+        <img class="paw about__paw about__paw--1" src="assets/paw.svg" alt="" width="56" height="56" loading="lazy" decoding="async" />
+        <img class="paw about__paw about__paw--2" src="assets/paw.svg" alt="" width="44" height="44" loading="lazy" decoding="async" />
+        <img class="paw about__paw about__paw--3" src="assets/paw.svg" alt="" width="48" height="48" loading="lazy" decoding="async" />
+        <img class="paw about__paw about__paw--4" src="assets/paw.svg" alt="" width="68" height="68" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="container about__inner">
+        <header class="section-header" id="sobre" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Sobre &amp; Serviços
+          </p>
+          <h2 class="section-title" id="servicos-titulo">Muito mais que banho e tosa: cuidado que acalma e encanta</h2>
+          <p class="section-text">
+            Na PET SITE, cada pet é recebido como parte da família. Unimos uma estrutura acolhedora,
+            equipe apaixonada e atenção individual para que cães e gatos fiquem à vontade em cada visita —
+            do banho relaxante à hospedagem com gostinho de casa.
+          </p>
+        </header>
+
+        <div class="about__card">
+          <!-- Gatinho dormindo em cima da borda do card -->
+          <img
+            class="about__pet about__pet--cat"
+            src="assets/card-cat-sleep.png"
+            alt=""
+            width="1536"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+            aria-hidden="true"
+          />
+
+          <!-- Cachorrinho apoiado na lateral esquerda do card -->
+          <img
+            class="about__pet about__pet--dog"
+            src="assets/card-dog.png"
+            alt=""
+            width="1024"
+            height="1536"
+            loading="lazy"
+            decoding="async"
+            aria-hidden="true"
+          />
+
+          <ul class="services__grid" role="list">
+            <li class="service-card" data-reveal>
+              <span class="service-card__icon" aria-hidden="true">🛁</span>
+              <h3 class="service-card__title">Banho relaxante</h3>
+              <p class="service-card__text">
+                Água morna, produtos suaves e muita paciência para deixar o seu pet limpinho e cheiroso.
+              </p>
+            </li>
+
+            <li class="service-card" data-reveal>
+              <span class="service-card__icon" aria-hidden="true">✂️</span>
+              <h3 class="service-card__title">Tosa higiênica e estética</h3>
+              <p class="service-card__text">
+                Tosa feita com calma e carinho, respeitando o estilo e o conforto de cada bichinho.
+              </p>
+            </li>
+
+            <li class="service-card" data-reveal>
+              <span class="service-card__icon" aria-hidden="true">🧶</span>
+              <h3 class="service-card__title">Creche</h3>
+              <p class="service-card__text">
+                Um dia cheio de brincadeiras, socialização e sonecas gostosas enquanto você resolve suas coisas.
+              </p>
+            </li>
+
+            <li class="service-card" data-reveal>
+              <span class="service-card__icon" aria-hidden="true">🏠</span>
+              <h3 class="service-card__title">Hospedagem</h3>
+              <p class="service-card__text">
+                Noites e estadias com acompanhamento próximo, rotina tranquila e atualizações para você.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 3 — DIFERENCIAIS
+         ============================================================ -->
+    <section class="features" id="diferenciais" aria-labelledby="diferenciais-titulo">
+      <div class="features__bg" aria-hidden="true">
+        <span class="features__blob features__blob--1"></span>
+        <span class="features__blob features__blob--2"></span>
+        <img class="paw paw--features" src="assets/paw.svg" alt="" width="64" height="64" loading="lazy" decoding="async" />
+        <img class="paw paw--features-2" src="assets/paw.svg" alt="" width="48" height="48" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="container features__inner">
+        <header class="section-header" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Por que a PET SITE?
+          </p>
+          <h2 class="section-title" id="diferenciais-titulo">Cuidado que a gente faria com os nossos próprios pets</h2>
+          <p class="section-text">
+            Estrutura acolhedora, atenção individual e transparência do começo ao fim para você ficar tranquilo.
+          </p>
+        </header>
+
+        <ul class="features__grid" role="list">
+          <li class="feature-card" data-reveal>
+            <span class="feature-card__icon" aria-hidden="true">💛</span>
+            <h3 class="feature-card__title">Carinho de verdade</h3>
+            <p class="feature-card__text">Equipe apaixonada por animais, que trata cada pet com calma e atenção individual.</p>
+          </li>
+          <li class="feature-card" data-reveal>
+            <span class="feature-card__icon" aria-hidden="true">🛡️</span>
+            <h3 class="feature-card__title">Ambiente seguro</h3>
+            <p class="feature-card__text">Espaço limpo, monitorado e organizado para cães e gatos ficarem tranquilos.</p>
+          </li>
+          <li class="feature-card" data-reveal>
+            <span class="feature-card__icon" aria-hidden="true">🧴</span>
+            <h3 class="feature-card__title">Produtos adequados</h3>
+            <p class="feature-card__text">Itens suaves e seguros, escolhidos de acordo com a pele e o pelo de cada pet.</p>
+          </li>
+          <li class="feature-card" data-reveal>
+            <span class="feature-card__icon" aria-hidden="true">📸</span>
+            <h3 class="feature-card__title">Você sempre por dentro</h3>
+            <p class="feature-card__text">Acompanhe o bem-estar do seu companheiro com atualizações durante a estadia.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4 — DEPOIMENTOS
+         ============================================================ -->
+    <section class="testimonials" id="depoimentos" aria-labelledby="depoimentos-titulo">
+      <div class="testimonials__bg" aria-hidden="true">
+        <img class="paw paw--testimonials-1" src="assets/paw.svg" alt="" width="52" height="52" loading="lazy" decoding="async" />
+        <img class="paw paw--testimonials-2" src="assets/paw.svg" alt="" width="38" height="38" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="container testimonials__inner">
+        <header class="section-header" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Depoimentos
+          </p>
+          <h2 class="section-title" id="depoimentos-titulo">Quem confia na PET SITE só tem coisa boa para contar</h2>
+          <p class="section-text">
+            Histórias reais de tutores que deixaram seus companheiros em boas mãos — e voltaram com o coração cheio.
+          </p>
+        </header>
+
+        <div class="testimonials__grid">
+          <figure class="testimonial-card" data-reveal>
+            <div class="testimonial-card__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              <p>O Thor volta sempre cheiroso, tranquilo e com aquele sorrisão. A equipe tem paciência de sobra e me mantém por dentro de cada detalhe.</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">🐶</span>
+              <span class="testimonial-card__author-text">
+                <strong class="testimonial-card__name">Mariana Alves</strong>
+                <span class="testimonial-card__pet">Tutora do Thor • Banho e tosa</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card" data-reveal>
+            <div class="testimonial-card__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              <p>Viajei sem preocupação nenhuma. Recebi fotos e novidades da Mia todos os dias e ela voltou super à vontade, como se estivesse em casa.</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">🐱</span>
+              <span class="testimonial-card__author-text">
+                <strong class="testimonial-card__name">Camila Rocha</strong>
+                <span class="testimonial-card__pet">Tutora da Mia • Hospedagem</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card" data-reveal>
+            <div class="testimonial-card__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              <p>O Bento chega em casa cansado de tanto brincar e feliz da vida. Dá para ver que é tratado com muito carinho e cuidado de verdade.</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">🐕</span>
+              <span class="testimonial-card__author-text">
+                <strong class="testimonial-card__name">Rafael Mendes</strong>
+                <span class="testimonial-card__pet">Tutor do Bento • Creche</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5 — FAQ (acordeão nativo com <details>/<summary>)
+         O atributo name="faq" torna os itens exclusivos (um aberto
+         por vez) em navegadores modernos, sem precisar de JS.
+         ============================================================ -->
+    <section class="faq" id="faq" aria-labelledby="faq-titulo">
+      <div class="container faq__inner">
+        <header class="section-header section-header--left" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Dúvidas frequentes
+          </p>
+          <h2 class="section-title" id="faq-titulo">Perguntas que recebemos com carinho</h2>
+          <p class="section-text">
+            Separamos as dúvidas que mais chegam por aqui. Se a sua não estiver na lista, é só chamar a gente no WhatsApp.
+          </p>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq__item" name="faq" open data-reveal>
+            <summary class="faq__question">Quais serviços a PET SITE oferece?</summary>
+            <p class="faq__answer">
+              Trabalhamos com banho, tosa, creche e hospedagem para cães e gatos, sempre com cuidado individual.
+            </p>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary class="faq__question">Preciso agendar horário?</summary>
+            <p class="faq__answer">
+              Sim! O agendamento garante que o seu pet seja atendido com calma e sem filas.
+            </p>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary class="faq__question">Vocês atendem gatos?</summary>
+            <p class="faq__answer">
+              Atendemos sim, com manejo tranquilo e um espaço pensado para o conforto dos felinos.
+            </p>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary class="faq__question">Como funciona a hospedagem?</summary>
+            <p class="faq__answer">
+              Seu pet fica em um ambiente seguro e monitorado, com rotina de alimentação, passeios e muito carinho.
+            </p>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary class="faq__question">Quais formas de pagamento vocês aceitam?</summary>
+            <p class="faq__answer">
+              Aceitamos Pix, cartões de débito e crédito. Fale com a nossa equipe pelo WhatsApp para confirmar valores e condições.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 6 — CTA FINAL / CONTATO
+         Troque o número 5511999999999 pelo WhatsApp real da loja.
+         ============================================================ -->
+    <section class="cta" id="contato" aria-labelledby="cta-titulo">
+      <div class="cta__bg" aria-hidden="true">
+        <img class="paw paw--cta-1" src="assets/paw.svg" alt="" width="48" height="48" loading="lazy" decoding="async" />
+        <img class="paw paw--cta-2" src="assets/paw.svg" alt="" width="32" height="32" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="container cta__inner">
+        <!-- Mascotes espiando acima do banner -->
+        <img
+          class="cta__pets"
+          src="assets/cta-pets.png"
+          alt=""
+          width="1774"
+          height="887"
+          loading="lazy"
+          decoding="async"
+          aria-hidden="true"
+        />
+
+        <div class="cta__content" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Agende agora
+          </p>
+          <h2 class="cta__title" id="cta-titulo">Seu pet merece um dia especial na PET SITE</h2>
+          <p class="cta__text">
+            Fale com a nossa equipe pelo WhatsApp e garanta banho, tosa, creche ou hospedagem com todo o carinho que ele merece.
+          </p>
+          <div class="cta__actions">
+            <a
+              class="btn btn--primary btn--large cta__btn"
+              href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20PET%20SITE"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Agendar horário na PET SITE pelo WhatsApp (abre em nova aba)"
+            >
+              <svg class="btn__whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+              Agendar pelo WhatsApp
+            </a>
+          </div>
+          <p class="cta__note">Atendimento rápido e sem compromisso • Seg a Sáb</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo" href="#topo" aria-label="PET SITE — voltar ao início">
+          <span class="logo__badge">
+            <svg class="logo__heart" viewBox="0 0 124 116" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="logo-heart-gradient-footer" x1="14%" y1="6%" x2="86%" y2="96%">
+                  <stop offset="0%" stop-color="#ff9a6c" />
+                  <stop offset="52%" stop-color="#f26b3a" />
+                  <stop offset="100%" stop-color="#d9522a" />
+                </linearGradient>
+              </defs>
+              <path
+                class="logo__heart-shape"
+                d="M62 104C24 78 10 54 10 37 10 20 24 10 40 10c10 0 18 6 22 15 4-9 12-15 22-15 16 0 30 10 30 27 0 17-14 41-52 67Z"
+                fill="url(#logo-heart-gradient-footer)"
+              />
+              <ellipse cx="39" cy="29" rx="12" ry="6.5" transform="rotate(-32 39 29)" fill="#FFFFFF" opacity=".3" />
+              <text class="logo__heart-text" x="62" y="48" text-anchor="middle">PET</text>
+              <text class="logo__heart-text logo__heart-text--accent" x="62" y="69" text-anchor="middle">SITE</text>
+            </svg>
+          </span>
+        </a>
+        <p class="footer__text">Banho, tosa, creche e hospedagem com amor e cuidado para cães e gatos.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegação do rodapé">
+        <p class="footer__heading">Navegação</p>
+        <ul class="footer__list" role="list">
+          <li><a class="footer__link" href="#inicio">Início</a></li>
+          <li><a class="footer__link" href="#servicos">Serviços</a></li>
+          <li><a class="footer__link" href="#diferenciais">Diferenciais</a></li>
+          <li><a class="footer__link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="footer__link" href="#faq">FAQ</a></li>
+          <li><a class="footer__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social-wrap">
+        <p class="footer__heading">Redes sociais</p>
+        <ul class="footer__social" role="list" aria-label="Redes sociais da PET SITE">
+          <!-- Substituir href="#" pelos perfis reais -->
+          <li><a class="footer__social-link" href="#" aria-label="PET SITE no Instagram">Instagram</a></li>
+          <li><a class="footer__social-link" href="#" aria-label="PET SITE no Facebook">Facebook</a></li>
+          <li>
+            <a
+              class="footer__social-link"
+              href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20PET%20SITE"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PET SITE no WhatsApp (abre em nova aba)"
+            >
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__copy">© 2026 PET SITE. Todos os direitos reservados.</p>
+      <p class="footer__made">Feito com 🧡 para pets e suas famílias.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20PET%20SITE"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com a PET SITE pelo WhatsApp (abre em nova aba)"
+  >
+    <span class="whatsapp-float__label" aria-hidden="true">Fale com a gente!</span>
+    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

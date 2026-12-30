@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 130" fill="none" role="img" aria-label="Placeholder: gatinho dormindo em cima do card">
+  <!-- Rabo enrolado -->
+  <path d="M212 82c38-4 60 16 44 32-8 8-22 2-16-6 4-8-8-12-26-12Z" fill="#7F92A3"/>
+  <!-- Corpo esticado -->
+  <ellipse cx="140" cy="76" rx="88" ry="34" fill="#8A9BA8"/>
+  <!-- Listras das costas -->
+  <path d="M140 44q10 16 2 32M166 42q10 16 2 32M192 46q9 14 2 28" stroke="#6F8192" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <!-- Barriga e patinhas -->
+  <ellipse cx="100" cy="90" rx="28" ry="18" fill="#F3E6D6"/>
+  <ellipse cx="106" cy="106" rx="17" ry="9" fill="#F3E6D6"/>
+  <ellipse cx="140" cy="108" rx="17" ry="9" fill="#F3E6D6"/>
+  <!-- Orelhas -->
+  <path d="M32 54 34 16l26 24Z" fill="#8A9BA8"/>
+  <path d="M37 46 38 28l12 12Z" fill="#F4A7B0"/>
+  <path d="M92 54 90 16 64 40Z" fill="#8A9BA8"/>
+  <path d="M87 46 86 28l-12 12Z" fill="#F4A7B0"/>
+  <!-- Cabeça -->
+  <circle cx="62" cy="70" r="34" fill="#8A9BA8"/>
+  <!-- Listras da testa -->
+  <path d="M48 46l4 9 3-10ZM59 42l4 11 4-11ZM72 46l3 10 4-9Z" fill="#6F8192" opacity=".8"/>
+  <!-- Bochechas -->
+  <circle cx="40" cy="82" r="5.5" fill="#F4A7B0" opacity=".4"/>
+  <circle cx="84" cy="82" r="5.5" fill="#F4A7B0" opacity=".4"/>
+  <!-- Olhos fechados -->
+  <path d="M40 68q7 7 14 0M70 68q7 7 14 0" stroke="#3B2A22" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Nariz e boca -->
+  <path d="M57 81h10l-5 6Z" fill="#F27C8E"/>
+  <path d="M62 87q-5 5-10 1M62 87q5 5 10 1" stroke="#3B2A22" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Bigodes -->
+  <path d="M36 84 16 82M36 89 16 92M88 84l20-2M88 89l20 3" stroke="#3B2A22" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+  <!-- Zzz -->
+  <text x="204" y="52" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#7A675C" opacity=".6">z</text>
+  <text x="220" y="38" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#7A675C" opacity=".65">z</text>
+  <text x="240" y="22" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#7A675C" opacity=".7">Z</text>
+</svg>

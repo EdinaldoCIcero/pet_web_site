@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" fill="none" role="img" aria-label="Placeholder: cachorrinho apoiado na borda do card">
+  <!-- Rabo -->
+  <path d="M166 150c28-2 38-22 30-38-6-12-20-6-14 4 6 10-2 20-16 20Z" fill="#D98A45"/>
+  <!-- Corpo -->
+  <rect x="82" y="96" width="80" height="104" rx="34" fill="#E8A05C"/>
+  <ellipse cx="122" cy="138" rx="28" ry="40" fill="#F8D9B8"/>
+  <!-- Braços apoiados -->
+  <rect x="90" y="164" width="16" height="34" rx="8" fill="#E8A05C"/>
+  <rect x="136" y="164" width="16" height="34" rx="8" fill="#E8A05C"/>
+  <!-- Orelhas -->
+  <ellipse cx="82" cy="84" rx="15" ry="30" transform="rotate(18 82 84)" fill="#A9643A"/>
+  <ellipse cx="160" cy="84" rx="15" ry="30" transform="rotate(-18 160 84)" fill="#A9643A"/>
+  <!-- Cabeça -->
+  <circle cx="121" cy="68" r="42" fill="#E8A05C"/>
+  <!-- Bochechas -->
+  <circle cx="96" cy="80" r="6" fill="#F08A6A" opacity=".35"/>
+  <circle cx="146" cy="80" r="6" fill="#F08A6A" opacity=".35"/>
+  <!-- Focinho -->
+  <ellipse cx="121" cy="84" rx="24" ry="18" fill="#FBE7CF"/>
+  <!-- Olhos -->
+  <circle cx="104" cy="60" r="5.2" fill="#3B2A22"/>
+  <circle cx="138" cy="60" r="5.2" fill="#3B2A22"/>
+  <circle cx="106" cy="58" r="1.8" fill="#FFFFFF"/>
+  <circle cx="140" cy="58" r="1.8" fill="#FFFFFF"/>
+  <!-- Nariz -->
+  <ellipse cx="121" cy="77" rx="8" ry="6.5" fill="#3B2A22"/>
+  <circle cx="118.5" cy="75" r="1.8" fill="#FFFFFF" opacity=".55"/>
+  <!-- Língua e boca -->
+  <path d="M114 86h14v10a7 7 0 0 1-14 0V86Z" fill="#F27C8E"/>
+  <path d="M108 89q13 9 26 0" stroke="#3B2A22" stroke-width="3" stroke-linecap="round"/>
+  <!-- Coleira e plaquinha -->
+  <rect x="95" y="102" width="52" height="11" rx="5.5" fill="#F26B3A"/>
+  <circle cx="121" cy="116" r="7" fill="#FFC94A"/>
+  <circle cx="121" cy="116" r="2.4" fill="#D9552A"/>
+  <!-- Patas na borda do card -->
+  <ellipse cx="100" cy="198" rx="20" ry="15" fill="#FBE7CF" stroke="#D98A45" stroke-width="3"/>
+  <ellipse cx="142" cy="198" rx="20" ry="15" fill="#FBE7CF" stroke="#D98A45" stroke-width="3"/>
+  <path d="M93 193v8M100 192v9M107 193v8M135 193v8M142 192v9M149 193v8" stroke="#D98A45" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
